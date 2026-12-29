@@ -4,6 +4,8 @@ Juego web 3D para compu y celu, basado en "Batman: el primer delito". Un wombat 
 
 **Jugar:** https://mkkc.github.io/wombat-aventura-patagonia/
 
+**Versión 2:** https://mkkc.github.io/wombat-aventura-patagonia/v2/
+
 ## Controles
 
 - Moverse: ← → o A / D

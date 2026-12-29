@@ -1,0 +1,21 @@
+{
+ "fondoLejano": "art/fondo-lejano.webp",
+ "fondoRefugio": "art/fondo-refugio.webp",
+ "logo": "art/logo.webp",
+ "coleccionable": "art/coleccionable.webp",
+ "icono": "art/icono.png",
+ "portada": "art/portada.webp",
+ "cielo1": "art/capa-cielo.webp",
+ "cordillera1": "art/capa-cordillera.webp",
+ "colinas1": "art/capa-colinas.webp",
+ "cielo2": "art/bioma2-cielo.webp",
+ "montanas2": "art/bioma2-montanas.webp",
+ "bosque2": "art/bioma2-bosque.webp",
+ "victoria": "art/victoria.webp",
+ "hudAmonite": "art/hud-amonite.webp",
+ "hudDistancia": "art/hud-distancia.webp",
+ "hudVida": "art/hud-vida.webp",
+ "heroeVictoria": "art/wombat_victoria.webp",
+ "heroeCorre": "art/wombat_corre.webp",
+ "condorHeroe": "art/condor_planea.webp"
+}

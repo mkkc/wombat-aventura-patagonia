@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>Wombat: aventura en la Patagonia · v2</title>
+    <meta name="description" content="Versión 2: acompañá al wombat por la estepa y el bosque de lengas, juntá amonites y salvá el yacimiento de dinosaurios." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wombat: aventura en la Patagonia (v2)" />
+    <meta property="og:description" content="Versión 2 del juego 3D: dos paisajes, personajes animados y derrumbes. Para compu y celu." />
+    <meta property="og:url" content="https://mkkc.github.io/wombat-aventura-patagonia/v2/" />
+    <meta property="og:image" content="https://mkkc.github.io/wombat-aventura-patagonia/v2/portada.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Wombat: aventura en la Patagonia (v2)" />
+    <meta name="twitter:description" content="Versión 2 del juego 3D: dos paisajes, personajes animados y derrumbes. Para compu y celu." />
+    <meta name="twitter:image" content="https://mkkc.github.io/wombat-aventura-patagonia/v2/portada.jpg" />
+    <link rel="icon" type="image/png" href="art/icono.png" />
+    <style>
+      html, body { margin: 0; padding: 0; background: #1d2a2a; color: #f3f5fa; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow-x: hidden; }
+      #root { min-height: 100vh; }
+      * { box-sizing: border-box; }
+      .win-breakdown { font-size: 13px !important; }
+      .hud-stack { display: flex; flex-direction: column; }
+      .hud-pts { font-size: 14px; font-weight: 600; color: #f2c14e; }
+      .help-touch { display: none; }
+      @keyframes wombatFade { from { opacity: 0 } to { opacity: 1 } }
+      @keyframes wombatFadeOut { from { opacity: 1 } to { opacity: 0; visibility: hidden } }
+      @keyframes wombatPop { 0% { transform: scale(0.2); opacity: 0 } 70% { transform: scale(1.25) } 100% { transform: scale(1) } }
+      @keyframes wombatBounce { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+      @media (max-width: 720px), (max-height: 440px) {
+        .desktop-hint, .help-desktop { display: none !important; }
+        .help-touch { display: inline; }
+        .game-main { padding: 12px 12px calc(12px + env(safe-area-inset-bottom, 0px)) !important; gap: 8px !important; }
+        .top { padding: 6px 12px !important; gap: 6px !important; }
+        .top-logo { height: 36px !important; }
+        .top-nav { gap: 6px !important; }
+        .hud-icon { width: 28px !important; height: 28px !important; }
+      }
+      @media (pointer: coarse) { .help-desktop, .desktop-hint { display: none !important; } .help-touch { display: inline; } }
+      @media (max-width: 560px) {
+        .hud-biome { display: none; }
+        .hud { flex-wrap: wrap !important; gap: 6px !important; padding-right: 50px; }
+        .hud > div { padding: 3px 8px 3px 5px !important; gap: 4px !important; }
+        .pause-btn { position: absolute; top: 0; right: 0; }
+        .controls { gap: 6px !important; flex-wrap: nowrap !important; }
+        .cluster { gap: 6px !important; }
+        .cluster { flex: 1 1 0; }
+        .cluster button { flex: 1 1 auto; min-width: 0 !important; padding: 0 6px !important; font-size: 13px !important; white-space: nowrap; }
+        .win-overlay { align-items: flex-end !important; padding: 12px !important; }
+        .win-hero { height: 84px !important; }
+        .frame-card { padding: 14px 14px !important; }
+      }
+      @media (min-width: 1100px) and (min-height: 600px) { .win-overlay { justify-content: flex-start !important; padding-left: 6% !important; } }
+      @media (max-height: 480px) {
+        .title-screen { gap: 6px !important; padding: 8px !important; }
+        .title-screen p { font-size: 13px; padding: 4px 12px !important; }
+        .title-screen button { font-size: 15px !important; padding: 6px 20px !important; }
+        .title-help { padding: 3px 12px !important; }
+        .top { padding: 4px 12px !important; }
+        .top-logo { height: 30px !important; }
+        .game-main { padding-top: 6px !important; padding-bottom: 6px !important; gap: 6px !important; }
+        .win-hero { display: none; }
+        .frame-card { padding: 10px 16px !important; max-width: 560px !important; }
+        .frame-card p { margin: 2px 0 !important; }
+        .win-stars { font-size: 22px !important; margin: 0 !important; }
+        .win-summary { margin: 2px 0 !important; }
+        .pause-col { flex-direction: row !important; flex-wrap: wrap; justify-content: center; }
+        .pause-row { margin: 2px 0 6px !important; }
+      }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } .scene-fade { display: none; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="juego.js"></script>
+  </body>
+</html>
